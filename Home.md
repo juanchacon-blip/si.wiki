@@ -4,5 +4,6 @@
 aqui va el contexto
 
 ## integrantes
-|codigo|estudiante|
-|------|----------|
+|codigo|nombre|
+|------|------|
+|2220232030|pepe le pew|
